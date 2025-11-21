@@ -1,5 +1,5 @@
 {
-  "name": "@executeautomation/playwright-mcp-server",
+  "name": "@iflow-mcp/playwright-mcp-server",
   "version": "1.0.6",
   "description": "Model Context Protocol servers for Playwright",
   "license": "MIT",
